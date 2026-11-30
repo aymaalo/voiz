@@ -82,7 +82,18 @@ export function Footer({ t, site, anchorBase = '' }: FooterProps) {
       </div>
 
       <div className="flex flex-col gap-4 border-t border-anthracite pt-6 text-[13px] text-muted sm:flex-row sm:items-center sm:justify-between">
-        <div>{t.footerRights}</div>
+        <div>
+          {t.footerRights}
+          <span aria-hidden="true" className="mx-2">·</span>
+          <a
+            href="https://malo-royan.com"
+            target="_blank"
+            rel="noopener"
+            className="transition hover:text-orange"
+          >
+            {t.footerSignature}
+          </a>
+        </div>
         <a
           href="#top"
           className="w-fit text-[12px] font-semibold tracking-[.18em] uppercase transition hover:-translate-y-[2px] hover:text-orange"

@@ -104,6 +104,8 @@ export type Dictionary = {
   /* footer */
   footerTagline: string;
   footerRights: string;
+  /** Credit link to the site's author — deliberately not editable from /admin/content. */
+  footerSignature: string;
   footerNav: string;
   footerSocial: string;
   footerContact: string;
@@ -274,6 +276,7 @@ const fr: Dictionary = {
 
   footerTagline: 'Agence de création et de post-production sonore',
   footerRights: '© 2026 VOIZ · Vortex of Noise',
+  footerSignature: 'Site web signé M.R.',
   footerNav: 'Menu',
   footerSocial: 'Réseaux',
   footerContact: 'Contact',
@@ -444,6 +447,7 @@ const en: Dictionary = {
 
   footerTagline: 'Sound creation and post-production agency',
   footerRights: '© 2026 VOIZ · Vortex of Noise',
+  footerSignature: 'Website Signed M.R.',
   footerNav: 'Menu',
   footerSocial: 'Social',
   footerContact: 'Contact',
